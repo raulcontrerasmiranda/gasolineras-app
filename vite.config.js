@@ -3,9 +3,9 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
+  base: '/gasolineras-app/',
   server: {
     port: 3000,
-    // Proxy para evitar el bloqueo CORS de la API del Ministerio
     proxy: {
       '/api': {
         target: 'https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes',

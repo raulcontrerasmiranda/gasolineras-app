@@ -1,5 +1,8 @@
 // ─── Endpoints base ────────────────────────────────────────────────────────
-const BASE = '/api'
+const isProd = import.meta.env.PROD
+const BASE = isProd
+  ? 'https://corsproxy.io/?https://sedeaplicaciones.minetur.gob.es/ServiciosRESTCarburantes/PreciosCarburantes'
+  : '/api'
 
 // Tipos de carburante con su clave exacta en la respuesta de la API
 export const CARBURANTES = {
