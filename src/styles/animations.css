@@ -1,0 +1,53 @@
+/* ─── Fade + slide de entrada ────────────────────────────────────────────── */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1);    opacity: 1; }
+  50%       { transform: scale(1.15); opacity: 0.6; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position:  400px 0; }
+}
+
+/* ─── Clases de animación ────────────────────────────────────────────────── */
+.anim-fade-up {
+  animation: fadeSlideUp 0.35s ease both;
+}
+
+.anim-fade-in {
+  animation: fadeIn 0.25s ease both;
+}
+
+/* Delay escalonado para listas */
+.anim-fade-up:nth-child(1)  { animation-delay: 0.00s; }
+.anim-fade-up:nth-child(2)  { animation-delay: 0.05s; }
+.anim-fade-up:nth-child(3)  { animation-delay: 0.10s; }
+.anim-fade-up:nth-child(4)  { animation-delay: 0.15s; }
+.anim-fade-up:nth-child(5)  { animation-delay: 0.20s; }
+.anim-fade-up:nth-child(6)  { animation-delay: 0.25s; }
+.anim-fade-up:nth-child(7)  { animation-delay: 0.30s; }
+.anim-fade-up:nth-child(8)  { animation-delay: 0.35s; }
+.anim-fade-up:nth-child(9)  { animation-delay: 0.40s; }
+.anim-fade-up:nth-child(10) { animation-delay: 0.45s; }
+
+/* Skeleton loader */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 50%, #f0f0f0 75%);
+  background-size: 400px 100%;
+  animation: shimmer 1.4s infinite;
+  border-radius: var(--radius-sm);
+}

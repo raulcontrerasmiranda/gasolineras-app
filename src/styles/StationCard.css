@@ -1,0 +1,127 @@
+.station-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: 1.1rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  border: 1.5px solid transparent;
+  transition: box-shadow var(--transition), border-color var(--transition), transform var(--transition);
+  cursor: default;
+}
+
+.station-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: var(--color-accent);
+  transform: translateY(-2px);
+}
+
+/* ─── Cabecera ───────────────────────────────────────────────────────────── */
+.station-card__header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.station-card__name {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  line-height: 1.2;
+}
+
+.station-card__address {
+  font-size: 0.8rem;
+  color: var(--color-muted);
+  margin-top: 0.2rem;
+}
+
+/* ─── Métricas destacadas ────────────────────────────────────────────────── */
+.station-card__metrics {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.metric {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: var(--color-bg);
+  border-radius: var(--radius-sm);
+  padding: 0.5rem 0.85rem;
+  min-width: 80px;
+  gap: 0.1rem;
+}
+
+.metric__label {
+  font-size: 0.68rem;
+  color: var(--color-muted);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  white-space: nowrap;
+}
+
+.metric__value {
+  font-size: 1.1rem;
+  font-weight: 800;
+  color: var(--color-primary);
+  letter-spacing: -0.5px;
+}
+
+.metric__value--price {
+  color: var(--color-secondary);
+}
+
+.metric__value--distance {
+  color: var(--color-primary);
+}
+
+.metric__value--null {
+  color: var(--color-border);
+  font-size: 0.9rem;
+}
+
+/* ─── Fila de precios extra ──────────────────────────────────────────────── */
+.station-card__prices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.price-tag {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 0.25rem 0.6rem;
+  font-size: 0.78rem;
+}
+
+.price-tag__name { color: var(--color-muted); }
+.price-tag__val  { font-weight: 700; color: var(--color-text); }
+.price-tag__val--null { color: var(--color-border); }
+
+/* ─── Footer de la tarjeta ───────────────────────────────────────────────── */
+.station-card__footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid var(--color-border);
+  font-size: 0.78rem;
+  color: var(--color-muted);
+}
+
+.station-card__horario {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
